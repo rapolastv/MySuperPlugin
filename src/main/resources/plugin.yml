@@ -1,0 +1,8 @@
+name: MySuperPlugin
+version: '1.0'
+main: tech.rapolastv.mySuperPlugin.Main
+api-version: '1.21'
+load: STARTUP
+authors: [ rapolastv, vikbcl ]
+description: This is a custom music api plugin it replaces lava chicken
+website: rapolas.tech
